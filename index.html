@@ -848,6 +848,9 @@ section{padding:8rem 5rem;position:relative;overflow:hidden}
   pointer-events:none;
 }
 .certs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.certs-sub{font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:56px 0 22px;display:flex;align-items:center;gap:16px}
+.certs-sub:first-of-type{margin-top:36px}
+.certs-sub::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(212,175,55,.4),transparent)}
 .cert{
   padding:1.6rem;background:var(--card);border:1px solid rgba(255,255,255,.05);
   position:relative;overflow:hidden;
@@ -1036,7 +1039,7 @@ footer p{
     </div>
     <div class="h-stats">
       <div><span class="stat-n">9+</span><span class="stat-l">Roles & Internships</span></div>
-      <div><span class="stat-n">23</span><span class="stat-l">Certifications</span></div>
+      <div><span class="stat-n">22</span><span class="stat-l">Certifications</span></div>
       <div><span class="stat-n">3+</span><span class="stat-l">Years Active</span></div>
     </div>
   </div>
@@ -1337,6 +1340,7 @@ footer p{
 <section class="certs-s" id="certs">
   <div class="s-label">05 — Certifications</div>
   <h2 class="s-title rv">Credentials that<br><em>speak volumes.</em></h2>
+    <div class="certs-sub rv">Courses &amp; Certifications</div>
   <div class="certs-grid rv">
     <div class="cert cert-clickable" onclick="openCert('Google · Coursera','Ask Questions to Make Data-Driven Decisions','Jan 2026','askq')"><div class="cert-iss">Google · Coursera</div><div class="cert-nm">Ask Questions to Make Data-Driven Decisions</div><div class="cert-dt">Jan 2026</div></div>
     <div class="cert cert-clickable" onclick="openCert('Google · Coursera','Foundations: Data, Data, Everywhere','Jan 2026','foundations')"><div class="cert-iss">Google · Coursera</div><div class="cert-nm">Foundations: Data, Data, Everywhere</div><div class="cert-dt">Jan 2026</div></div>
@@ -1352,15 +1356,20 @@ footer p{
     <div class="cert cert-clickable" onclick="openCert('LearnTube.ai','Python Basic Quiz — Certification','Feb 2024','python')"><div class="cert-iss">LearnTube.ai</div><div class="cert-nm">Python Basic Quiz — Certification</div><div class="cert-dt">Feb 2024</div></div>
     <div class="cert cert-clickable" onclick="openCert('Coursera','Build a Website using Wix Artificial Design Intelligence','May 2026','wix')"><div class="cert-iss">Coursera</div><div class="cert-nm">Build a Website using Wix Artificial Design Intelligence</div><div class="cert-dt">May 2026</div></div>
     <div class="cert cert-clickable" onclick="openCert('Anthropic','Certificate of Completion: Claude 101','Jun 2026','claude')"><div class="cert-iss">Anthropic</div><div class="cert-nm">Certificate of Completion: Claude 101</div><div class="cert-dt">Jun 2026</div></div>
-    <div class="cert cert-clickable" onclick="openCert('MyGov India','Certificate of Completion of Quiz in Viksit Bharat','May 2022','viksit')"><div class="cert-iss">MyGov India</div><div class="cert-nm">Certificate of Completion of Quiz in Viksit Bharat</div><div class="cert-dt">May 2022</div></div>
     <div class="cert cert-clickable" onclick="openCert('LinkedIn Learning','What Is Generative AI?','Jun 2026','genai')"><div class="cert-iss">LinkedIn Learning</div><div class="cert-nm">What Is Generative AI?</div><div class="cert-dt">Jun 2026</div></div>
     <div class="cert cert-clickable" onclick="openCert('Google for Startups','Startup School: Prompt to Prototype','Dec 2025','startup')"><div class="cert-iss">Google for Startups</div><div class="cert-nm">Startup School: Prompt to Prototype</div><div class="cert-dt">Dec 2025</div></div>
     <div class="cert cert-clickable" onclick="openCert('Wadhwani Foundation','Ignite India — Content Completion','Sep 2025','wadhwani')"><div class="cert-iss">Wadhwani Foundation</div><div class="cert-nm">Ignite India — Content Completion</div><div class="cert-dt">Sep 2025</div></div>
+  </div>
+  <div class="certs-sub rv">Extra-Curricular &amp; Volunteering</div>
+  <div class="certs-grid rv">
+    <div class="cert cert-clickable" onclick="openCert('MyGov India','Certificate of Completion of Quiz in Viksit Bharat','May 2022','viksit')"><div class="cert-iss">MyGov India</div><div class="cert-nm">Certificate of Completion of Quiz in Viksit Bharat</div><div class="cert-dt">May 2022</div></div>
     <div class="cert cert-clickable" onclick="openCert('Woxsen University · Wroclaw UEB','Certificate of Volunteering — ICCT 2026','Mar 2026','icct')"><div class="cert-iss">Woxsen University · Wroclaw UEB</div><div class="cert-nm">Certificate of Volunteering — ICCT 2026</div><div class="cert-dt">Mar 2026</div></div>
+  </div>
+  <div class="certs-sub rv">Leadership &amp; Recognition</div>
+  <div class="certs-grid rv">
     <div class="cert cert-clickable" onclick="openCert('Woxsen Student Council','Best Executive 2025–26 — Jashn, The Cultural Club','2025–2026','bestexec')"><div class="cert-iss">Woxsen Student Council</div><div class="cert-nm">Best Executive 2025–26 — Jashn, The Cultural Club</div><div class="cert-dt">2025–2026</div></div>
     <div class="cert cert-clickable" onclick="openCert('EF Hult Prize','Campus Director, Woxsen University — Confirmation Letter','2026/27','hult_letter')"><div class="cert-iss">EF Hult Prize</div><div class="cert-nm">Campus Director, Woxsen University — Confirmation Letter</div><div class="cert-dt">2026/27</div></div>
     <div class="cert cert-clickable" onclick="openCert('Unstop','Campus Ambassador — Selection Letter','2025–26',['unstop_letter','unstop_id'])"><div class="cert-iss">Unstop</div><div class="cert-nm">Campus Ambassador — Selection Letter</div><div class="cert-dt">2025–26</div></div>
-    <div class="cert cert-clickable" onclick="openCert('EF Hult Prize','Campus Director — Confirmation of Selection','2026/27','hult_letter')"><div class="cert-iss">EF Hult Prize</div><div class="cert-nm">Campus Director — Confirmation of Selection</div><div class="cert-dt">2026/27</div></div>
   </div>
 </section>
 
